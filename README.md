@@ -7,8 +7,18 @@ bills and writes summary reports. It was originally written as an individual
 Fundamentals of Programming coursework assignment and uses only the Python standard
 library.
 
-> This is coursework material. No licence file is included and it is intended to be
-> kept private.
+> **Published as a Public GitHub repository:**
+> https://github.com/Ridma-kithara/ewaste-management-console
+> Published with the owner's explicit approval. This repository contains only the
+> program, sample data/report and tests; assessment briefs, student-ID documents
+> and marking material are not included. The code is released under the MIT
+> License (see `LICENSE`).
+
+The original assignment described a fictional recycling client called "Green
+Lantern Corps Recyclers"; that name remains in the console banner, report text and
+module docstring. No logos, artwork or other third-party assets are included, and
+this project is not affiliated with or endorsed by any comics publisher or
+recycling company.
 
 ## Features
 
@@ -62,11 +72,19 @@ Result at audit time (Python 3.10.13, 2026-12-25): **33 tests passed**,
 ## Project Structure
 
 ```
+LICENSE            MIT License
 main.py            Console application and all business logic
 test_main.py       Unit tests (unittest)
 ewaste_data.json   Sample/source data file
 ewaste_report.txt  Sample report output
 ```
+
+## Licence
+
+MIT License — see `LICENSE`. The project uses only the Python standard library,
+so there are no third-party dependencies to license. The `main.py` module
+docstring, the `test_main.py` suite, the README and the sample data are the
+owner's own work.
 
 ## Audit Fixes
 
